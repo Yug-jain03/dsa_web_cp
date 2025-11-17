@@ -1,0 +1,3 @@
+# Nested Styles
+This is *bold and _italic_ text* together.
+This is _italic and *bold* text_ reversed.
